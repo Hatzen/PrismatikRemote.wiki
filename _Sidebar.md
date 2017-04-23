@@ -1,4 +1,5 @@
-# The screens  
+# Table of Contents
+- The Screens
   1. [Start](Start)  
   2. [Profiles](Profiles)    
   3. [Notifications](Notifications)    
@@ -7,6 +8,6 @@
   6. [Console](Console)  
   7. [Settings](Settings)  
 
-# [Report Bugs & Feature Requests](ReportBugsAndFeatureRequests)
+- [Report Bugs & Feature Requests](ReportBugsAndFeatureRequests)
 
-# [Questions & Answers](QuestionsAndAnswers)
+- [Questions & Answers](QuestionsAndAnswers)
