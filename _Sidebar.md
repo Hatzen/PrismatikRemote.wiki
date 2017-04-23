@@ -7,6 +7,6 @@
   6. [Console](Console)  
   7. [Settings](Settings)  
 
-# [Report Bugs & Feature Requests](Report Bugs & Feature Requests)
+# [Report Bugs & Feature Requests](ReportBugsAndFeatureRequests)
 
-# [Questions & Answers](Questions & Answers)
+# [Questions & Answers](QuestionsAndAnswers)
