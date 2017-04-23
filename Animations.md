@@ -1,0 +1,1 @@
+TODO: Implement. There will be a tool to make loops, keep lights for x milliseconds and set color of every led for every step.
