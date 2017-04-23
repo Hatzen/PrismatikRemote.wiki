@@ -1,4 +1,6 @@
 # Table of Contents
+- What you have to know
+  1. [The LOCK](TheLock)  
 - The Screens
   1. [Start](Start)  
   2. [Profiles](Profiles)    
