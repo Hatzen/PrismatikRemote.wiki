@@ -1,1 +1,1 @@
-If you are happy with my work and want to give something back send me a mail or pay me a beer :)
+If you are happy with my work and want to give something back send me a mail or pay me a beer (paypal will come) :)
