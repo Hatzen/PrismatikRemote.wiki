@@ -1,2 +1,2 @@
 For some actions the App have to LOCK Prismatik. This means while the application is locked the user cannot do any changes at the pc. To see if the device is locked you can check the lock icon in the tray icon on the computer or on the upper right corner in the app. The lock is set as long as the lights are changed by the app (On "SET LIGHTS" or on Notifications) and also when you are setting anything related to Prismatik on your computer.  
-You can unlock Prismatik on the star-screen by pressing the "UNSET LIGHTS"-button.
+You can unlock Prismatik on the start-screen by pressing the "UNSET LIGHTS"-button.
